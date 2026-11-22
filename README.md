@@ -14,10 +14,10 @@
 
 | **Language** | **Problems Solved** |
 | ------------ | ------------------- |
-| Java         | <!-- JAVA_COUNT -->0<!-- /JAVA_COUNT --> |
-| JavaScript   | <!-- JS_COUNT -->0<!-- /JS_COUNT --> |
-| Python       | <!-- PYTHON_COUNT -->0<!-- /PYTHON_COUNT --> |
-| **Total**    | <!-- TOTAL_COUNT -->0<!-- /TOTAL_COUNT --> |
+| Java         | <!-- JAVA_COUNT -->32<!-- /JAVA_COUNT --> |
+| JavaScript   | <!-- JS_COUNT -->26<!-- /JS_COUNT --> |
+| Python       | <!-- PYTHON_COUNT -->4<!-- /PYTHON_COUNT --> |
+| **Total**    | <!-- TOTAL_COUNT -->62<!-- /TOTAL_COUNT --> |
 ## 📁 Repository Structure
 
 ```text
