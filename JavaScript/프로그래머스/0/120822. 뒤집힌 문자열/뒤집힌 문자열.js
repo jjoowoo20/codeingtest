@@ -1,7 +1,4 @@
 function solution(my_string) {
-    var answer = '';
-    for(let i=0; i<my_string.length; i++){
-        answer += my_string.charAt(my_string.length-1-i);
-    }
+    var answer = my_string.split("").reverse().join("");
     return answer;
 }
