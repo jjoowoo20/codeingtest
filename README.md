@@ -16,8 +16,8 @@
 | ------------ | ------------------- |
 | Java         | <!-- JAVA_COUNT -->32<!-- /JAVA_COUNT --> |
 | JavaScript   | <!-- JS_COUNT -->31<!-- /JS_COUNT --> |
-| Python       | <!-- PYTHON_COUNT -->5<!-- /PYTHON_COUNT --> |
-| **Total**    | <!-- TOTAL_COUNT -->68<!-- /TOTAL_COUNT --> |
+| Python       | <!-- PYTHON_COUNT -->6<!-- /PYTHON_COUNT --> |
+| **Total**    | <!-- TOTAL_COUNT -->69<!-- /TOTAL_COUNT --> |
 ## 📁 Repository Structure
 
 ```text
