@@ -12,13 +12,12 @@
 
 ## 📚 Problem Solving
 
-| Language | Problems Solved |
-|:---:|:---:|
-| Java | 32 |
-| JavaScript | 26 |
-| Python | 4 |
-| **Total** | **62** |
-
+| **Language** | **Problems Solved** |
+| ------------ | ------------------- |
+| Java         | <!-- JAVA_COUNT -->0<!-- /JAVA_COUNT --> |
+| JavaScript   | <!-- JS_COUNT -->0<!-- /JS_COUNT --> |
+| Python       | <!-- PYTHON_COUNT -->0<!-- /PYTHON_COUNT --> |
+| **Total**    | <!-- TOTAL_COUNT -->0<!-- /TOTAL_COUNT --> |
 ## 📁 Repository Structure
 
 ```text
