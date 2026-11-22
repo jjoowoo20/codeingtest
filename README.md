@@ -15,9 +15,9 @@
 | **Language** | **Problems Solved** |
 | ------------ | ------------------- |
 | Java         | <!-- JAVA_COUNT -->32<!-- /JAVA_COUNT --> |
-| JavaScript   | <!-- JS_COUNT -->26<!-- /JS_COUNT --> |
+| JavaScript   | <!-- JS_COUNT -->27<!-- /JS_COUNT --> |
 | Python       | <!-- PYTHON_COUNT -->4<!-- /PYTHON_COUNT --> |
-| **Total**    | <!-- TOTAL_COUNT -->62<!-- /TOTAL_COUNT --> |
+| **Total**    | <!-- TOTAL_COUNT -->63<!-- /TOTAL_COUNT --> |
 ## 📁 Repository Structure
 
 ```text
